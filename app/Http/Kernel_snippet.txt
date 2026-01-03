@@ -1,0 +1,2 @@
+// Add to $routeMiddleware array in app/Http/Kernel.php:
+'is_admin' => \App\Http\Middleware\IsAdmin::class,
